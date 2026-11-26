@@ -1,32 +1,59 @@
 body {
     font-family: Arial;
-    background: #eee;
+    padding: 20px;
     }
     
     .container {
-    width: 700px;
-    margin: auto;
+    max-width: 700px;
+    margin: 0 auto;
     }
     
-    .form, .filters, .ticket {
+    h1 {
+    color: #5b2ea6;
+    }
+    
+    .form {
     background: white;
-    padding: 10px;
-    margin: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
     }
     
     label {
     display: block;
     }
     
-    .open {
-    color: blue;
-    }
-    
-    .completed {
-    color: green;
+    input, select {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 10px;
     }
     
     button {
-    background: blue;
+    background: #8b5cf6;
     color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
     }
+
+    .filters {
+    background: white;
+    padding: 10px;
+    margin-bottom: 20px;
+    }
+    
+    .ticket {
+    background: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    }
+    
+    .open {
+    color: rgb(216, 131, 219);
+    }
+    
+    .completed {
+    color: rgb(162, 113, 241);
+    }
+    
+    
